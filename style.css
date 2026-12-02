@@ -64,26 +64,19 @@ address { font-style: normal; overflow-wrap: anywhere; }
   .entree { display: block; }
   .cassette { width: 195px; }
   h1 { font-size: 34px; }
-  
-/* Barre de navigation */
-body > nav {
+  nav {
   background-color: #493528;
   padding: 14px;
   margin-bottom: 20px;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px;
+  text-align: center;
 }
 
-body > nav a {
+nav a {
   color: #faf5e9;
   text-decoration: none;
   font-weight: bold;
-  padding: 8px 10px;
 }
 
-body > nav a:hover {
-  background-color: #854521;
-  color: white;
+nav a:hover {
+  color: #e3b58a;
 }
