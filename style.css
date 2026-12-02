@@ -65,9 +65,7 @@ address { font-style: normal; overflow-wrap: anywhere; }
   .cassette { width: 195px; }
   h1 { font-size: 34px; }
 }
-
 /* BARRE DE NAVIGATION */
-
 body > a {
   display: inline-block;
   background-color: #3f2d22;
