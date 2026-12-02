@@ -64,7 +64,10 @@ address { font-style: normal; overflow-wrap: anywhere; }
   .entree { display: block; }
   .cassette { width: 195px; }
   h1 { font-size: 34px; }
-  nav {
+}
+
+/* Barre de navigation */
+nav {
   background-color: #493528;
   padding: 14px;
   margin-bottom: 20px;
