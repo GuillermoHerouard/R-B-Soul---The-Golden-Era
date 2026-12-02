@@ -64,21 +64,26 @@ address { font-style: normal; overflow-wrap: anywhere; }
   .entree { display: block; }
   .cassette { width: 195px; }
   h1 { font-size: 34px; }
-
+  
 /* Barre de navigation */
-body > a {
-  display: inline-block;
+body > nav {
   background-color: #493528;
+  padding: 14px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+body > nav a {
   color: #faf5e9;
   text-decoration: none;
-  padding: 10px 8px;
-  font-size: 15px;
   font-weight: bold;
+  padding: 8px 10px;
 }
 
-/* Quand on passe la souris sur un lien */
-body > a:hover {
+body > nav a:hover {
   background-color: #854521;
-  color: #ffffff;
+  color: white;
 }
-
