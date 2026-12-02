@@ -64,7 +64,7 @@ address { font-style: normal; overflow-wrap: anywhere; }
   .entree { display: block; }
   .cassette { width: 195px; }
   h1 { font-size: 34px; }
-}
+
 /* Barre de navigation */
 body > a {
   display: inline-block;
