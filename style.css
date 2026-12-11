@@ -32,7 +32,7 @@ q { quotes: "« " " »" "‹ " " ›"; }
   margin: 16px 0;
 }
 nav ol { margin-top: 6px; padding-left: 28px; }
-.cassette { width: 280px; max-width: 100%; margin: 14px 20px 0 0; }
+.cassette { width: 350px; max-width: 100%; margin: 14px 20px 0 0; }
 .cassette img { border: 5px solid #e3d4bd; box-sizing: border-box; }
 img { max-width: 100%; height: auto; display: block; }
 figcaption, .source { font-size: 0.9rem; color: #56483d; }
